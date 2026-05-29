@@ -1,0 +1,6 @@
+{
+  "name": "Quản lý Hợp đồng Đo đạc",
+  "description": "Phần mềm quản lý hợp đồng đo đạc, theo dõi tiến độ hồ sơ, phân công cán bộ, lịch đo đạc, thống kê hiệu suất, lưu trữ hồ sơ điện tử và xuất báo cáo.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
